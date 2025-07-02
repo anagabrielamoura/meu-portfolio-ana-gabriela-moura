@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação | Ana Gabriela Moura Faria</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos específicos da página Formação */
+        .education-item {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .institution {
+            color: #bdc3c7;
+            font-style: italic;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .course-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 1.2rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        
+        .course-item:hover {
+            transform: translateY(-3px);
+            background-color: rgba(52, 152, 219, 0.2);
+        }
+        
+        .skills-list {
+            list-style-position: inside;
+            column-count: 2;
+            margin-left: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .skills-list {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-container">
+        <div class="background-overlay"></div>
+    </div>
+    
+    <header>
+        <div class="header-content">
+            <h1>Ana Gabriela Moura Faria</h1>
+            <p>Supervisora de Contratos | Especialista em RH</p>
+        </div>
+        
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="sobre.html" class="active">Sobre Mim</a>
+            <a href="formacao.html">Formação</a>
+            <a href="portfolio.html">Experiência</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h2>Formação Acadêmica</h2>
+            
+            <div class="education-item">
+                <h3>Bacharel em Administração de Empresas</h3>
+                <p class="institution">Universidade Estácio de Sá</p>
+            </div>
+            
+            <div class="education-item">
+                <h3>Pós-graduação em Engenharia da Produção com Gerenciamento de Projetos</h3>
+                <p class="institution">Faculdade Líbano</p>
+            </div>
+            
+            <div class="education-item">
+                <h3>Pós-graduação em Metodologia Ágil (cursando)</h3>
+                <p class="institution">Faculdade Líbano</p>
+            </div>
+
+            <h3>Cursos Complementares</h3>
+            
+            <div class="courses-grid">
+                <div class="course-item">
+                    <h4>Gestão na palma da mão</h4>
+                    <p class="institution">Stefanini (In Company)</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Gestão de riscos</h4>
+                    <p class="institution">Cursos ComExito</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Gestores de RH: como evitar ações trabalhistas</h4>
+                    <p class="institution">ESAGS</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Qualidade em Serviço</h4>
+                    <p class="institution">FGV</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Recursos Humanos</h4>
+                    <p class="institution">FGV</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Formação de Líderes</h4>
+                    <p class="institution">ESAGS</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Sopa de Letrinhas</h4>
+                    <p class="institution">Stefanini (In Company)</p>
+                </div>
+                
+                <div class="course-item">
+                    <h4>Marketing Pessoal</h4>
+                    <p class="institution">Stefanini (In Company)</p>
+                </div>
+            </div>
+
+            <div class="skills-section">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="skills-list">
+                    <li>Windows</li>
+                    <li>Pacote Microsoft Office e BROffice</li>
+                    <li>Outlook Express</li>
+                    <li>Sistemas Corporativos SAP/ERP</li>
+                    <li>Power BI</li>
+                    <li>Project Manager</li>
+                </ul>
+            </div>
+
+            <div class="languages-section">
+                <h3>Idiomas</h3>
+                <p>Inglês - Nível intermediário (cursando com professor particular)</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
